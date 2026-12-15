@@ -10,9 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
 <style>
-:root{color-scheme:light dark;--paper:#f5f6fb;--card:#fff;--ink:#17163a;--mute:#5b5a78;--indigo:#23226b;--gold:#a8851f;--line:#d9dae8;--head:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;--ui:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif}
-@media(prefers-color-scheme:dark){:root{--paper:#0e0d26;--card:#17163a;--ink:#eceaf8;--mute:#a9a8c8;--indigo:#b9b8f5;--gold:#e0b84a;--line:#2b2a58}}
-*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#FAF6F0;--card:#FFFDF9;--ink:#3E2A20;--mute:#5C3D2E;--indigo:#5C3D2E;--gold:#C9A86A;--line:#E8DCC8;--head:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;--ui:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#2A1D16;--card:#3E2A20;--ink:#FAF6F0;--mute:#D8C9B8;--indigo:#E8DCC8;--gold:#C9A86A;--line:#5C3D2E}}
 html{scroll-behavior:smooth;scroll-padding-top:4rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.03rem/1.7 var(--body)}
 a{color:var(--indigo);text-underline-offset:3px}
@@ -22,12 +21,12 @@ nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px s
 nav .wrap{display:flex;flex-wrap:wrap;gap:.3rem 1.5rem;padding-top:.85rem;padding-bottom:.85rem;font:600 .95rem var(--ui)}
 nav a{text-decoration:none;color:var(--mute)}
 nav a:hover{color:var(--ink);text-decoration:underline}
-.hero{background:#100f2e;color:#f3f1ff;padding:4.5rem 0 4rem}
+.hero{background:#3E2A20;color:#FAF6F0;padding:4.5rem 0 4rem}
 h1{font:700 clamp(2.6rem,8vw,4.8rem)/1.05 var(--head);letter-spacing:-.02em;margin:0 0 .8rem}
-h1 .fn{color:#e0b84a}
-.role{font:600 1.2rem var(--ui);letter-spacing:.02em;color:#c9c7e6;margin:0 0 1.2rem}
+h1 .fn{color:#C9A86A}
+.role{font:600 1.2rem var(--ui);letter-spacing:.02em;color:#E8DCC8;margin:0 0 1.2rem}
 .lede{max-width:38rem;color:var(--mute);margin:0 0 1.6rem}
-.hero .lede{color:#c9c7e6}
+.hero .lede{color:#E8DCC8}
 section{padding:3.2rem 0;border-top:1px solid var(--line)}
 h2{font:700 clamp(1.7rem,4vw,2.2rem)/1.15 var(--head);margin:0 0 1.5rem}
 h3{font:600 1.08rem/1.35 var(--head);margin:0 0 .3rem}
@@ -49,10 +48,10 @@ h4{font:600 1rem var(--ui);margin:2.2rem 0 .9rem;padding-bottom:.4rem;border-bot
 .btns{display:flex;flex-wrap:wrap;gap:.7rem}
 .btn{display:inline-block;padding:.6rem 1.2rem;border-radius:.3rem;font:600 .95rem var(--ui);text-decoration:none;border:2px solid var(--indigo);color:var(--indigo)}
 .btn.fill{background:var(--indigo);color:var(--paper)}
-.btn:hover{background:var(--gold);border-color:var(--gold);color:#100f2e}
-.hero .btn{border-color:#e0b84a;color:#e0b84a}
-.hero .btn.fill{background:#e0b84a;color:#100f2e}
-.hero .btn:hover{background:#fff;border-color:#fff;color:#100f2e}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:#3E2A20}
+.hero .btn{border-color:#C9A86A;color:#C9A86A}
+.hero .btn.fill{background:#C9A86A;color:#3E2A20}
+.hero .btn:hover{background:#fff;border-color:#fff;color:#3E2A20}
 dl{margin:0}dt{font:600 1.02rem/1.35 var(--head)}dd{margin:.15rem 0 1.2rem;color:var(--mute)}
 footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--mute);font:.9rem var(--ui)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -68,27 +67,27 @@ h2{counter-increment:n}
 h2::before{content:"0" counter(n);display:block;font:600 .8rem var(--ui);letter-spacing:.16em;color:var(--gold);margin-bottom:.5rem}
 h2::after{content:"";display:block;height:1px;background:var(--line);margin-top:1rem}
 .hero{position:relative;overflow:hidden}
-.hero::before,.hero::after{content:"";position:absolute;border:1px solid #e0b84a55;border-radius:50%}
+.hero::before,.hero::after{content:"";position:absolute;border:1px solid #C9A86A55;border-radius:50%}
 .hero::before{width:28rem;height:28rem;right:-9rem;top:-10rem}
-.hero::after{width:15rem;height:15rem;right:-1rem;top:-3.5rem;border-color:#e0b84a33}
+.hero::after{width:15rem;height:15rem;right:-1rem;top:-3.5rem;border-color:#C9A86A33}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:end}
 h1{font-size:clamp(3rem,9vw,5.8rem);line-height:1}
 h1 .fn{display:block}
-.toc{border-left:3px solid #e0b84a;padding:.2rem 0 .2rem 1.4rem;margin:0;list-style:none;animation:fadeUp .8s ease-out .48s both}
+.toc{border-left:3px solid #C9A86A;padding:.2rem 0 .2rem 1.4rem;margin:0;list-style:none;animation:fadeUp .8s ease-out .48s both}
 .toc li+li{margin-top:.9rem}
-.toc a{display:block;color:#f3f1ff;text-decoration:none}
+.toc a{display:block;color:#FAF6F0;text-decoration:none}
 .toc b{display:block;font:600 1.05rem var(--head)}
-.toc em{font:600 .78rem var(--ui);letter-spacing:.14em;color:#e0b84a;font-style:normal;margin-right:.7rem}
-.toc span{font:.88rem var(--ui);color:#c9c7e6}
-.toc a:hover b{color:#e0b84a}
-.card{background:#100f2e;color:#f3f1ff;border:0;border-radius:.3rem;overflow:hidden;padding:0 1.3rem 1.2rem}
+.toc em{font:600 .78rem var(--ui);letter-spacing:.14em;color:#C9A86A;font-style:normal;margin-right:.7rem}
+.toc span{font:.88rem var(--ui);color:#E8DCC8}
+.toc a:hover b{color:#C9A86A}
+.card{background:#3E2A20;color:#FAF6F0;border:0;border-radius:.3rem;overflow:hidden;padding:0 1.3rem 1.2rem}
 .card::before,.card::after{content:"";display:block;height:14px;margin:0 -1.3rem;background:radial-gradient(circle at 8px 7px,var(--paper) 3.2px,transparent 3.6px) 0 0/16px 14px repeat-x}
 .card::before{margin-bottom:1rem}
 .card::after{margin-top:1.1rem}
-.card h3{color:#f3f1ff}
-.card p{color:#c9c7e6}
-.card .btn{border-color:#e0b84a;color:#e0b84a}
-.card .btn:hover{background:#fff;border-color:#fff;color:#100f2e}
+.card h3{color:#FAF6F0}
+.card p{color:#E8DCC8}
+.card .btn{border-color:#C9A86A;color:#C9A86A}
+.card .btn:hover{background:#fff;border-color:#fff;color:#3E2A20}
 .card:hover{box-shadow:0 0 0 2px var(--gold)}
 .tile{box-shadow:6px 6px 0 var(--gold);margin:0 6px 6px 0}
 @media(max-width:680px){.hero .wrap{grid-template-columns:1fr;gap:2rem}}
@@ -173,12 +172,12 @@ h1 .fn{display:block}
 <h4>Graphic design</h4>
 <!-- Put your images in an "images" folder named design-1.jpg to design-6.jpg. Add or remove tiles as needed. -->
 <div class="grid">
-<div class="tile" data-label="Add images/design-1.jpg"><img src="images/design-1.jpg" alt="Graphic design work 1" loading="lazy" onerror="this.remove()"></div>
-<div class="tile" data-label="Add images/design-2.jpg"><img src="images/design-2.jpg" alt="Graphic design work 2" loading="lazy" onerror="this.remove()"></div>
-<div class="tile" data-label="Add images/design-3.jpg"><img src="images/design-3.jpg" alt="Graphic design work 3" loading="lazy" onerror="this.remove()"></div>
-<div class="tile" data-label="Add images/design-4.jpg"><img src="images/design-4.jpg" alt="Graphic design work 4" loading="lazy" onerror="this.remove()"></div>
-<div class="tile" data-label="Add images/design-5.jpg"><img src="images/design-5.jpg" alt="Graphic design work 5" loading="lazy" onerror="this.remove()"></div>
-<div class="tile" data-label="Add images/design-6.jpg"><img src="images/design-6.jpg" alt="Graphic design work 6" loading="lazy" onerror="this.remove()"></div>
+<a class="tile" href="images/design-1.jpg" target="_blank" rel="noopener" data-label="Add images/design-1.jpg"><img src="images/design-1.jpg" alt="Graphic design work 1" loading="lazy"></a>
+<a class="tile" href="images/design-2.jpg" target="_blank" rel="noopener" data-label="Add images/design-2.jpg"><img src="images/design-2.jpg" alt="Graphic design work 2" loading="lazy"></a>
+<a class="tile" href="images/design-3.jpg" target="_blank" rel="noopener" data-label="Add images/design-3.jpg"><img src="images/design-3.jpg" alt="Graphic design work 3" loading="lazy"></a>
+<a class="tile" href="images/design-4.jpg" target="_blank" rel="noopener" data-label="Add images/design-4.jpg"><img src="images/design-4.jpg" alt="Graphic design work 4" loading="lazy"></a>
+<a class="tile" href="images/design-5.jpg" target="_blank" rel="noopener" data-label="Add images/design-5.jpg"><img src="images/design-5.jpg" alt="Graphic design work 5" loading="lazy"></a>
+<a class="tile" href="images/design-6.jpg" target="_blank" rel="noopener" data-label="Add images/design-6.jpg"><img src="images/design-6.jpg" alt="Graphic design work 6" loading="lazy"></a>
 </div>
 
 <p><a class="btn" href="https://www.behance.net/harithaharilal">See more design work on Behance</a></p>
