@@ -252,7 +252,10 @@ h1 .fn{display:block}
 </div></section>
 </main>
 
-<footer><div class="wrap">Haritha Harilal. Department of Media &amp; Communication, Central University of Tamil Nadu.</div></footer>
+<footer><div class="wrap">
+<p>© 2026 Haritha Harilal. All Rights Reserved.</p>
+<p>Department of Media & Communication, Central University of Tamil Nadu.</p>
+</div></footer>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const x=e.target;x.classList.add('in');setTimeout(()=>x.style.transitionDelay='',1500);io.unobserve(x)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('section .wrap > :not(.grid):not(.media), .grid > *, .media > *').forEach(e=>{const p=e.parentNode;if(p.classList.contains('grid')||p.classList.contains('media'))e.style.transitionDelay=Math.min([...p.children].indexOf(e),5)*80+'ms';e.classList.add('rv');io.observe(e)});
